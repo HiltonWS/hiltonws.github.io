@@ -16,15 +16,15 @@
   "devDependencies": {
     "autoprefixer": "^10.4.19",
     "css-loader": "^7.1.1",
-    "glob": "^11.0.0",
+    "glob": "^15.0.19",
     "mini-css-extract-plugin": "^2.9.0",
     "postcss-loader": "^7.0.2",
-    "purgecss-webpack-plugin": "^6.0.0",
+    "purgecss-webpack-plugin": "^9.1.0",
     "sass": "^1.77.8",
     "sass-loader": "^14.2.1",
     "style-loader": "^3.3.4",
     "webpack": "^5.97.1",
     "webpack-cli": "^5.1.4",
-    "webpack-dev-server": "^5.0.4"
+    "webpack-dev-server": "^5.2.7"
   }
 }
